@@ -1,8 +1,8 @@
 'use client';
 import React, { useState, useEffect } from 'react';
 // @ts-ignore
-import { WhatsAppWidget } from 'react-whatsapp-widget';
-import 'react-whatsapp-widget/dist/index.css';
+
+
 import { Code2, TrendingUp, Search, Monitor, Rocket, ArrowUp, Terminal } from 'lucide-react';
 
 export default function Home() {
@@ -213,15 +213,7 @@ export default function Home() {
         <ArrowUp size={24} />
       </button>
 
-      {/* WhatsApp Widget (Bottom Right) */}
-      {mounted && (
-        <WhatsAppWidget 
-          phoneNumber="18587075401" 
-          companyName="PixelMedia Developer"
-          replyTimeText="Typically replies instantly"
-          message="System Initialized. 🚀 How can I assist with your software or SEO requirements today?"
-        />
-      )}
+    
     </main>
   );
 }
