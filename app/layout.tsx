@@ -1,6 +1,7 @@
 import './globals.css'
 import JsonLd from './components/JsonLd';
-import GoogleAnalytics from './components/GoogleAnalytics'; // 1. Import it
+import GoogleAnalytics from './components/GoogleAnalytics';
+import WhatsAppButton from './components/WhatsAppButton';
 
 export const metadata = {
   title: 'PixelMedia | Premium Full-Stack Development',
@@ -41,8 +42,9 @@ export default function RootLayout({
     <html lang="en" className="scroll-smooth">
       <body className="bg-slate-950 text-slate-50 font-sans antialiased">
         <JsonLd />
-        <GoogleAnalytics /> {/* 2. Render it inside the body */}
+        <GoogleAnalytics />
         {children}
+        <WhatsAppButton />
       </body>
     </html>
   )
