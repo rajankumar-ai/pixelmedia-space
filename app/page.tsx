@@ -32,17 +32,35 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-slate-950 font-sans selection:bg-blue-500 selection:text-white text-slate-200">
       
+      
       {/* Ultra-Premium Glassmorphism Navigation */}
-      <nav className="fixed w-full bg-slate-950/70 backdrop-blur-xl border-b border-white/10 z-50 p-5 transition-all">
-        <div className="max-w-7xl mx-auto flex justify-between items-center">
-          <h1 className="text-2xl font-black tracking-tighter text-white flex items-center gap-2">
-  
-  PixelMedia<span className="text-blue-500">.space</span>
-</h1>
-          <div className="hidden md:flex gap-8 font-semibold text-sm text-slate-400">
-            <a href="#about" className="hover:text-blue-400 transition-colors">The Developer</a>
-            <a href="#services" className="hover:text-blue-400 transition-colors">Expertise</a>
-            <a href="#contact" className="hover:text-blue-400 transition-colors">Contact</a>
+      <nav className="fixed w-full z-50 transition-all">
+        {/* Contact Info Top Bar (Now visible on mobile with flex-wrap) */}
+        <div className="bg-slate-950/95 border-b border-white/5 py-2 px-4 text-[10px] sm:text-xs font-medium text-slate-400">
+          <div className="max-w-7xl mx-auto flex flex-wrap justify-center sm:justify-end gap-3 sm:gap-6">
+            <a href="mailto:enquiry@pixelmedia.space" className="hover:text-blue-400 transition-colors flex items-center gap-1.5">
+              ✉️ enquiry@pixelmedia.space
+            </a>
+            <a href="tel:+447446353695" className="hover:text-blue-400 transition-colors flex items-center gap-1.5">
+              📞 UK: +44 7446 353695
+            </a>
+            <a href="tel:+13203022238" className="hover:text-blue-400 transition-colors flex items-center gap-1.5">
+              📞 US: +1 320 302 2238
+            </a>
+          </div>
+        </div>
+
+        {/* Main Navigation */}
+        <div className="bg-slate-950/70 backdrop-blur-xl border-b border-white/10 p-5">
+          <div className="max-w-7xl mx-auto flex justify-between items-center">
+            <h1 className="text-2xl font-black tracking-tighter text-white flex items-center gap-2">
+              PixelMedia<span className="text-blue-500">.space</span>
+            </h1>
+            <div className="hidden md:flex gap-8 font-semibold text-sm text-slate-400">
+              <a href="#about" className="hover:text-blue-400 transition-colors">The Developer</a>
+              <a href="#services" className="hover:text-blue-400 transition-colors">Expertise</a>
+              <a href="#contact" className="hover:text-blue-400 transition-colors">Contact</a>
+            </div>
           </div>
         </div>
       </nav>
