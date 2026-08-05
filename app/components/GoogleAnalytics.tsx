@@ -6,7 +6,7 @@ export default function GoogleAnalytics() {
     <>
       <Script
         strategy="afterInteractive"
-        src={`https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX`}
+        src={`https://www.googletagmanager.com/gtag/js?id=AW-11007086753`}
       />
       <Script
         id="google-analytics"
@@ -17,6 +17,7 @@ export default function GoogleAnalytics() {
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'G-NWVJWG6H6D');
+            gtag('config', 'AW-11007086753');
           `,
         }}
       />
