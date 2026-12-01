@@ -41,11 +41,11 @@ export default function Home() {
             <a href="mailto:enquiry@pixelmedia.space" className="hover:text-blue-400 transition-colors flex items-center gap-1.5">
               ✉️ enquiry@pixelmedia.space
             </a>
-            <a href="tel:+447446353695" className="hover:text-blue-400 transition-colors flex items-center gap-1.5">
-              📞 UK: +44 7446 353695
+            <a href="tel:+447882722135" className="hover:text-blue-400 transition-colors flex items-center gap-1.5">
+              📞 UK: +44 7882 722135
             </a>
-            <a href="tel:+13203022238" className="hover:text-blue-400 transition-colors flex items-center gap-1.5">
-              📞 US: +1 320 302 2238
+            <a href="tel:+13433070707" className="hover:text-blue-400 transition-colors flex items-center gap-1.5">
+              📞 US: +1 343 307 07 07
             </a>
           </div>
         </div>
